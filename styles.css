@@ -19,7 +19,6 @@ ul {
   display: flex;
   gap: 15px;
   align-items: center;
-
 }
 
 .logo {
@@ -35,13 +34,15 @@ ul {
 }
 
 .wave-pic {
-  float: right;
   width: 550px;
 }
 
 .hero {
   min-width: 300px;
+  display: flex;
+  gap: 50px;
 }
+
 .hero-main-text {
   font-size: 48px;
   color: #F9FAF8;
