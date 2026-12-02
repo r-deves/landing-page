@@ -132,6 +132,7 @@ button {
   padding: 40px 90px;
 
   display: flex;
+  border-radius: 10px;
 }
 
 .coa-header {
