@@ -8,9 +8,6 @@ body {
 .header-hero {
   background-color: #1F2937;
   padding: 16px 200px 150px; 
-
-  display: flex;
-  flex-direction: column;
 }
 
 ul {
@@ -31,8 +28,8 @@ ul {
 }
 
 .link {
-  font-size: 21px;
-  color: lightgray;
+  font-size: 18px;
+  color: #E5E7EB;
 }
 
 /* hero section */
