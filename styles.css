@@ -124,4 +124,29 @@ button {
   text-align: right;
 }
 
+/* call to action section*/
+
+.call-to-action {
+  background-color: #3882F6;
+  margin: 80px 160px;
+  padding: 40px 90px;
+
+  display: flex;
+}
+
+.coa-header {
+  color: white;
+  font-size: 25px;
+  font-weight: 600;
+}
+
+.action-button {
+  margin-left: auto;
+  border: 3px solid white;
+}
+
+.action {
+  color: lightgray
+}
+
 
