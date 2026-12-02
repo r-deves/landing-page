@@ -3,6 +3,8 @@ body {
   font-family: Roboto;
 }
 
+/* header section */
+
 .header-hero {
   background-color: #1F2937;
   padding: 16px 200px 150px; 
@@ -32,6 +34,8 @@ ul {
   font-size: 21px;
   color: lightgray;
 }
+
+/* hero section */
 
 .wave-pic {
   width: 550px;
@@ -65,3 +69,40 @@ button {
   font-size: 18px;
 }
 
+/* information section */
+
+.info-section {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  padding: 50px 200px 100px;
+}
+
+.info-header {
+  font-size: 36px;
+  color: #1F2937;
+  font-weight: 900;
+  margin-bottom: 50px;
+}
+
+.pokes {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.mon {
+  flex-basis: 200px;
+}
+
+.pokepic {
+  border: 3px solid #3882F6;
+  border-radius: 13px;
+  padding: 10px;
+  margin-bottom: 8px;
+}
+
+.dex-entry {
+  color: gray
+}
